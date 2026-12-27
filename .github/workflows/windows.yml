@@ -1,0 +1,21 @@
+name: Windows build and tests
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build with Windows PowerShell 5.1
+        shell: powershell
+        run: .\build.ps1
+      - name: Run isolated tests
+        shell: pwsh
+        run: .\test.ps1
