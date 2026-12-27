@@ -1,0 +1,17 @@
+# Machine-specific private metadata
+DiskBill.data/
+*.dbsnap
+*.dbsnap.tmp
+
+# Local builds, tests, and release bundles
+.work/
+dist/
+releases/
+*.exe
+*.pdb
+*.zip
+*.user
+.vs/
+.idea/
+Thumbs.db
+Desktop.ini
